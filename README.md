@@ -1,7 +1,5 @@
 # Vendor-Performance-Analysis
-Here’s a complete, professional **README.md** for your project — perfect for GitHub:
 
----
 
 # 🧾 Exploratory Data Analysis on Inventory and Sales Data
 
